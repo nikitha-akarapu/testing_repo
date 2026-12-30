@@ -22,4 +22,5 @@ test("Login to application", async ({ request }) => {
 //   console.log("access token",reponseBody.data.accessToken);
 //   console.log("id of the user",reponseBody.data.user.id);
 expect(reponseBody.data.user).toHaveProperty("id",1);
+
 });
